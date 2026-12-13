@@ -1,0 +1,10 @@
+{
+  "name": "orphanage-hr-system-monorepo",
+  "version": "1.0.0",
+  "description": "Centralized HR Management System for Orphanage Network (12+ Branches)",
+  "scripts": {
+    "server": "cd server && npm start",
+    "client": "cd client && npm run dev",
+    "seed": "cd server && node prisma/seed.js"
+  }
+}
